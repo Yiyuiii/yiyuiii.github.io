@@ -474,8 +474,9 @@ for (const viewport of [
     await page.setViewportSize(viewport);
     await page.goto("/toys/#moegirl-quiz");
 
-    await expect(page.locator("#moegirl-quiz")).toHaveAttribute("open", "");
-    await expect(page.getByText("萌娘百科猜猜", { exact: true })).toBeVisible();
+    const quiz = page.locator("#moegirl-quiz");
+    await expect(quiz).toHaveAttribute("open", "");
+    await expect(quiz.getByText("萌娘百科猜猜", { exact: true })).toBeVisible();
     await expect(page.locator("[data-quiz-source-select]")).toHaveCount(0);
     await expect(page.locator(".moegirl-quiz__privacy")).toContainText("萌娘百科 API");
     expect(externalRequests).toEqual([]);
