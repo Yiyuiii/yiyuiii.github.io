@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Toys
-description: Small site features and lightweight experiments that take only seconds to try.
+description: Pick a game at random, try a puzzle or a handy tool, and explore our favorite interactive sites.
 permalink: /en/toys/
 lang: en
 schema_type: CollectionPage
@@ -12,7 +12,7 @@ translation_url: /toys/
 translation_key: toys-index
 translation_source: _pages/toys.md
 translation_status: current
-source_hash: f430cb21bc4664aeb84165c71e68776862255edb8990025bd8b69b75c86b30e9
+source_hash: c5ebaafdd5c72cade41e29373805614d6da7f3e065b99fcc8a1fecc8b191880c
 ---
 
 {% include toy-index.liquid %}

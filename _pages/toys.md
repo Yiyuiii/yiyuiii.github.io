@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 小玩意
-description: 几秒钟就能上手的站内功能与轻量实验。
+description: 随机玩一款游戏，试试逻辑谜题和实用工具，或逛逛精选的游戏与交互科普网站。
 permalink: /toys/
 lang: zh
 schema_type: CollectionPage

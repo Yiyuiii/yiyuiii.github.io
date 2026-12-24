@@ -1,0 +1,198 @@
+sites:
+  - id: orchidlines
+    name:
+      zh: OrchidLines
+      en: OrchidLines
+    url:
+      zh: https://orchidlines.com/tools/games/
+      en: https://orchidlines.com/tools/games/
+    scope: global
+    language:
+      zh: 英文
+      en: English
+    description:
+      zh: 花最少的钱截断水流，或给蚂蚁设计一条绕远的路。更多数学游戏见原站。
+      en: Cut off a water supply on a budget or make an ant take the long way home.
+    games:
+      - id: orchidlines_culvert
+        title:
+          zh: 截断水流
+          en: Culvert
+        url:
+          zh: https://orchidlines.com/tools/games/culvert.html
+          en: https://orchidlines.com/tools/games/culvert.html
+        description:
+          zh: 截断哪些管道，才能花最少的钱让水流不到终点？
+          en: Block every route from spring to sink at minimum cost by finding the bottleneck.
+      - id: orchidlines_anthill
+        title:
+          zh: 蚂蚁绕路
+          en: Anthill
+        url:
+          zh: https://orchidlines.com/tools/games/anthill.html
+          en: https://orchidlines.com/tools/games/anthill.html
+        description:
+          zh: 放置石块改变蚂蚁的最短路线，让距离恰好达到目标。
+          en: Place pebbles to alter the ant’s shortest route until it reaches the target length.
+      - id: orchidlines_fathom
+        title:
+          zh: 说谎者
+          en: Fathom
+        url:
+          zh: https://orchidlines.com/tools/games/fathom.html
+          en: https://orchidlines.com/tools/games/fathom.html
+        description:
+          zh: 你只能问是非题，对方可以说一次谎。能找出藏起来的数字吗？
+          en: Find the secret number by asking yes-or-no questions. One answer may be a lie.
+      - id: orchidlines_trawl
+        title:
+          zh: 最少渔网
+          en: Trawl
+        url:
+          zh: https://orchidlines.com/tools/games/trawl.html
+          en: https://orchidlines.com/tools/games/trawl.html
+        description:
+          zh: 每张网能捕到的鱼不同。最少用几张网能集齐所有鱼？
+          en: Catch every surveyed species with as few nets as possible, avoiding greedy traps.
+      - id: orchidlines_watch
+        title:
+          zh: 最少守卫
+          en: Watch
+        url:
+          zh: https://orchidlines.com/tools/games/watch.html
+          en: https://orchidlines.com/tools/games/watch.html
+        description:
+          zh: 在房间安排最少守卫，让每条走廊都处于监视范围。
+          en: Place the fewest guards so every corridor is watched.
+      - id: orchidlines_mains
+        title:
+          zh: 铺设电缆
+          en: Mains
+        url:
+          zh: https://orchidlines.com/tools/games/mains.html
+          en: https://orchidlines.com/tools/games/mains.html
+        description:
+          zh: 用最低总成本把所有村庄接入电源，避免铺出多余回路。
+          en: Connect every village to the supply with the cheapest cable network.
+      - id: orchidlines_rounds
+        title:
+          zh: 邮递员路线
+          en: Rounds
+        url:
+          zh: https://orchidlines.com/tools/games/rounds.html
+          en: https://orchidlines.com/tools/games/rounds.html
+        description:
+          zh: 邮递员要走遍所有街道再回到起点。哪些路值得走两遍？
+          en: Which streets should you walk twice to cover them all and get back at the lowest cost?
+      - id: orchidlines_toll
+        title:
+          zh: 封路疏堵
+          en: Toll
+        url:
+          zh: https://orchidlines.com/tools/games/toll.html
+          en: https://orchidlines.com/tools/games/toll.html
+        description:
+          zh: 试着封几条路，让全城的平均通勤时间尽可能短。
+          en: Which roads could you close to reduce the average travel time across town?
+      - id: orchidlines_relay
+        title:
+          zh: 信号同步
+          en: Relay
+        url:
+          zh: https://orchidlines.com/tools/games/relay.html
+          en: https://orchidlines.com/tools/games/relay.html
+        description:
+          zh: 调整信号塔延迟，让网络中的所有灯同时亮起。
+          en: Tune relay delays until every lamp in the network lights at the same time.
+
+  - id: masu-puzzle
+    name:
+      zh: Masu Puzzle
+      en: Masu Puzzle
+    url:
+      zh: https://masupuzzle.com/zh-hans/
+      en: https://masupuzzle.com/
+    scope: both
+    language:
+      zh: 简体中文
+      en: English
+    description:
+      zh: 每天来做一道纸笔谜题。沿格子画回路、放星星，或在岛屿之间架桥。
+      en: Daily pencil puzzles. Draw loops, place stars or connect islands with bridges.
+    games:
+      - id: masu_star_battle
+        title:
+          zh: 星战
+          en: Star Battle
+        url:
+          zh: https://masupuzzle.com/zh-hans/star-battle/
+          en: https://masupuzzle.com/star-battle/
+        description:
+          zh: 每行、每列和每个区块放置一颗星，星星不能相邻。
+          en: Place one star in every row, column, and region without adjacent stars.
+      - id: masu_slitherlink
+        title:
+          zh: 数回
+          en: Slitherlink
+        url:
+          zh: https://masupuzzle.com/zh-hans/slitherlink/
+          en: https://masupuzzle.com/slitherlink/
+        description:
+          zh: 根据数字画出不交叉、不分叉的完整回路。
+          en: Draw one unbroken loop whose numbered cells have the required edges.
+      - id: masu_akari
+        title:
+          zh: 点灯
+          en: Akari
+        url:
+          zh: https://masupuzzle.com/zh-hans/akari/
+          en: https://masupuzzle.com/akari/
+        description:
+          zh: 点亮全部白格，同时让灯泡互不照到，并满足黑格数字。
+          en: Light every white cell without lamps seeing each other or breaking clues.
+      - id: masu_nurikabe
+        title:
+          zh: 数墙
+          en: Nurikabe
+        url:
+          zh: https://masupuzzle.com/zh-hans/nurikabe/
+          en: https://masupuzzle.com/nurikabe/
+        description:
+          zh: 围出符合数字大小的小岛，让墙连成一片且不出现四格方块。
+          en: Build numbered islands and one connected wall without making a 2×2 block.
+      - id: masu_hashi
+        title:
+          zh: 数桥
+          en: Hashi
+        url:
+          zh: https://masupuzzle.com/zh-hans/hashi/
+          en: https://masupuzzle.com/hashi/
+        description:
+          zh: 每座岛的桥数要等于岛上的数字。让所有岛连通，桥不能交叉。
+          en: Connect every island without crossings. Match each island’s total to its number.
+
+  - id: layton-quizknock
+    name:
+      zh: 雷顿教授 × QuizKnock
+      en: Professor Layton × QuizKnock
+    url:
+      zh: https://puzzle.layton.jp/zh-cn/
+      en: https://puzzle.layton.jp/us/
+    scope: both
+    language:
+      zh: 简体中文
+      en: English
+    description:
+      zh: 三道免费谜题，卡住时可以逐条看提示。刷新页面会清空进度。
+      en: Three free puzzles with hints you can reveal one at a time. Refreshing clears your progress.
+    games:
+      - id: layton_quizknock_challenge
+        title:
+          zh: 三道限定谜题
+          en: Three Event Puzzles
+        url:
+          zh: https://puzzle.layton.jp/zh-cn/
+          en: https://puzzle.layton.jp/us/
+        description:
+          zh: 看地图、逆转比赛结果、解火柴数字谜。刷新页面会清空进度。
+          en: Try a map, a tournament bracket or a matchstick puzzle. Refreshing clears your progress.

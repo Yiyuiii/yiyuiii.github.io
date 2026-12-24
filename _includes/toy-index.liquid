@@ -2,16 +2,23 @@
 {% if lang_key == 'zh-CN' %}{% assign lang_key = 'zh' %}{% endif %}
 {% assign toys = site.data.toys %}
 {% assign copy = toys.page[lang_key] %}
+{% assign discovery = site.data.toy_discovery[lang_key] %}
 
 <div
-  class="toy-index"
+  class="toy-index" id="toys-top"
   data-toy-index
   data-toy-loading="{{ copy.loading | escape }}"
   data-toy-load-error="{{ copy.load_error | escape }}"
 >
   <header class="toy-index__header">
     <h1 class="sr-only">{{ page.title }}</h1>
-    <p class="toy-index__introduction">{{ copy.introduction }}</p>
+    {% include toy-draw.liquid %}
+    <nav class="toy-jumps" aria-labelledby="toy-jumps-label">
+      <span id="toy-jumps-label" class="sr-only toy-index__introduction">{{ copy.introduction }}</span>
+      <a href="#database">{{ discovery.games }}</a>
+      <a href="#random-generators">{{ discovery.utilities }}</a>
+      <a href="#picks">{{ discovery.picks }}</a>
+    </nav>
   </header>
 
   <div class="toy-list">
@@ -20,6 +27,7 @@
       {% if group.title %}{% assign group_title = group.title[lang_key] %}{% endif %}
       <section
         class="toy-group{% unless group_title %} toy-group--ungrouped{% endunless %}"
+        id="{{ group.id | escape }}"
         data-toy-group="{{ group.id | escape }}"
         {% if group_title %}aria-labelledby="toy-group-{{ group.id | escape }}-title"{% endif %}
       >
@@ -118,6 +126,8 @@
       </section>
     {% endfor %}
   </div>
+
+  {% include toy-picks.liquid %}
 
   <script type="application/json" data-toy-asset-manifest>
     {

@@ -1,0 +1,38 @@
+zh:
+  fallback: 试试这款
+  draw: 随机玩一个
+  next: 换一个
+  play: 在本站玩
+  visit: 前往游戏
+  new_tab: 在新标签页打开
+  games: 游戏与挑战
+  utilities: 生成器与工具
+  picks: 站外精选
+  intro: 「大陆简中」优先考虑简体中文界面和大陆访问体验，「全球」侧重功能和上手难度。链接在新标签页打开。
+  collections: 游戏与谜题
+  tools: 在线工具
+  explore: 交互探索
+  scope:
+    cn: 大陆简中
+    global: 全球
+    both: 大陆简中 · 全球
+  back: 回到顶部
+en:
+  fallback: Try this game
+  draw: Pick a game
+  next: Shuffle
+  play: Play here
+  visit: Visit game
+  new_tab: Opens in a new tab
+  games: Games
+  utilities: Tools
+  picks: Web picks
+  intro: Mainland picks favor Simplified Chinese and access from mainland China. Global picks focus on features and ease of use. Links open in new tabs.
+  collections: Games and puzzles
+  tools: Online tools
+  explore: Interactive learning
+  scope:
+    cn: Mainland China
+    global: Global
+    both: Mainland China · Global
+  back: Back to top

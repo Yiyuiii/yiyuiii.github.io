@@ -85,5 +85,26 @@
       {% assign search_first = false %}
     {% endfor %}
   {% endfor %}
+  {% for collection in site.data.toy_games.sites %}
+    ,{
+      "title": {{ collection.name[lang_key] | jsonify }},
+      "description": {{ collection.description[lang_key] | jsonify }},
+      "tags": [{% for game in collection.games limit:3 %}{{ game.title[lang_key] | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
+      "url": {{ text.urls.toys | append: '#pick-' | append: collection.id | relative_url | jsonify }},
+      "kind": {{ text.nav.toys | jsonify }}
+    }
+  {% endfor %}
+  {% assign toy_shelves = "tools,explore" | split: "," %}
+  {% for shelf in toy_shelves %}
+    {% for use in site.data.toy_resources[shelf] %}
+      {% capture providers %}{% for entry in use.links %}{{ entry.name[lang_key] }}{% unless forloop.last %} · {% endunless %}{% endfor %}{% endcapture %}
+      ,{
+        "title": {{ use.title[lang_key] | jsonify }},
+        "description": {{ providers | jsonify }},
+        "url": {{ text.urls.toys | append: '#pick-' | append: use.id | relative_url | jsonify }},
+        "kind": {{ text.nav.toys | jsonify }}
+      }
+    {% endfor %}
+  {% endfor %}
 ]
 </script>

@@ -1,0 +1,41 @@
+{% capture outside %}target="_blank" rel="external noopener noreferrer"{% endcapture %}
+<section class="toy-picks" id="picks" aria-labelledby="picks-title">
+  <h2 id="picks-title">{{ discovery.picks }}</h2>
+  <p class="toy-picks__intro">{{ discovery.intro }}</p>
+  <h3 id="game-sites">{{ discovery.collections }}</h3>
+  <div class="toy-picks__sites">
+    {% for collection in site.data.toy_games.sites %}
+      <article data-game-site="{{ collection.id }}" id="pick-{{ collection.id }}">
+        <div class="toy-picks__meta">{{ discovery.scope[collection.scope] }}{% unless collection.scope == "both" %} · {{ collection.language[lang_key] }}{% endunless %}</div>
+        <h4><a {{ outside }} href="{{ collection.url[lang_key] | escape }}">{{ collection.name[lang_key] | escape }} <span aria-hidden="true">↗</span></a></h4>
+        <p>{{ collection.description[lang_key] | escape }}</p>
+        {% if collection.games.size > 1 %}
+          <div class="toy-picks__shortcuts">
+            {% for game in collection.games limit:3 %}
+              <a {{ outside }} href="{{ game.url[lang_key] | escape }}" title="{{ game.description[lang_key] | escape }}">{{ game.title[lang_key] | escape }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+  {% assign shelves = "tools,explore" | split: "," %}
+  {% for shelf in shelves %}
+    <h3 id="web-{{ shelf }}">{{ discovery[shelf] }}</h3>
+    <div class="toy-picks__resources toy-picks__resources--{{ shelf }}">
+      {% for use in site.data.toy_resources[shelf] %}
+        <article id="pick-{{ use.id }}">
+          <h4>{{ use.title[lang_key] | escape }}</h4>
+          {% for entry in use.links %}
+            <div>
+              <a {{ outside }} href="{{ entry.url[lang_key] | escape }}">{{ entry.name[lang_key] | escape }} <span aria-hidden="true">↗</span></a>
+              <span class="toy-picks__meta">{{ discovery.scope[entry.scope] }}</span>
+              <p>{{ entry.note[lang_key] | escape }}</p>
+            </div>
+          {% endfor %}
+        </article>
+      {% endfor %}
+    </div>
+  {% endfor %}
+  <a class="toy-picks__back" href="#toys-top">{{ discovery.back }} ↑</a>
+</section>

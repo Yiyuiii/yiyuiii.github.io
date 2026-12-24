@@ -2,21 +2,10 @@
 # Styles used only by the bilingual toys index.
 ---
 @charset "utf-8";
+@use "toy-discovery";
 
 .toy-index {
   width: 100%;
-}
-
-.toy-index__header {
-  max-width: 42rem;
-  margin-bottom: clamp(1.8rem, 4vw, 2.5rem);
-}
-
-.toy-index__introduction {
-  margin: 0;
-  color: var(--body);
-  font-size: 1.02rem;
-  line-height: 1.75;
 }
 
 .toy-list,

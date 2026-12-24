@@ -1,0 +1,127 @@
+tools:
+  - id: edit-images
+    title:
+      zh: 在线修图
+      en: Online image editing
+    links:
+      - name:
+          zh: 美图设计室
+          en: Meitu Designkit
+        url:
+          zh: https://www.designkit.com/
+          en: https://www.designkit.com/
+        scope: cn
+        note:
+          zh: 抠图、消除杂物或调整尺寸。部分功能需上传图片或登录。
+          en: Remove backgrounds, erase objects or resize photos. Some tools require uploads or sign-in.
+      - name:
+          zh: Photopea
+          en: Photopea
+        url:
+          zh: https://www.photopea.com/
+          en: https://www.photopea.com/
+        scope: global
+        note:
+          zh: 在浏览器里打开 PSD、修改图层，基础编辑在本机完成。
+          en: Open PSDs and edit layers in your browser. Basic edits run on your device.
+
+  - id: pdf
+    title:
+      zh: PDF 处理
+      en: PDF tools
+    links:
+      - name:
+          zh: WPS PDF
+          en: WPS PDF
+        url:
+          zh: https://pdf.wps.cn/
+          en: https://pdf.wps.cn/
+        scope: cn
+        note:
+          zh: 合并、拆分或转换 PDF。文件上传到云端，部分功能需登录。
+          en: Merge, split or convert PDFs in the cloud. Some tools require sign-in.
+      - name:
+          zh: PDF24 Tools
+          en: PDF24 Tools
+        url:
+          zh: https://tools.pdf24.org/zh/
+          en: https://tools.pdf24.org/en/
+        scope: global
+        note:
+          zh: 压缩、合并或签署 PDF。文件会上传至服务器处理。
+          en: Compress, combine or sign PDFs. Files are uploaded for processing.
+
+  - id: diagrams
+    title:
+      zh: 流程图与白板
+      en: Diagrams and whiteboards
+    links:
+      - name:
+          zh: ProcessOn
+          en: ProcessOn
+        url:
+          zh: https://www.processon.com/
+          en: https://www.processon.com/
+        scope: cn
+        note:
+          zh: 和同伴一起画流程图与思维导图，内容自动同步到云端。
+          en: Simplified-Chinese diagrams and mind maps with real-time collaboration and cloud sync.
+      - name:
+          zh: Excalidraw
+          en: Excalidraw
+        url:
+          zh: https://excalidraw.com/
+          en: https://excalidraw.com/
+        scope: global
+        note:
+          zh: 无需登录就能画草图。单人绘图默认保存在浏览器里。
+          en: Hand-drawn whiteboard with no account required. Scenes stay local until shared.
+
+explore:
+  - id: science
+    title:
+      zh: 科学仿真
+      en: Science simulations
+    links:
+      - name:
+          zh: PhET 互动仿真
+          en: PhET Interactive Simulations
+        url:
+          zh: https://phet.colorado.edu/zh_CN/
+          en: https://phet.colorado.edu/en/
+        scope: both
+        note:
+          zh: 拖动滑块改变实验条件，观察电路、波和分子如何变化。
+          en: Move sliders to see how changes affect circuits, waves and molecules.
+
+  - id: math
+    title:
+      zh: 动态数学
+      en: Dynamic mathematics
+    links:
+      - name:
+          zh: GeoGebra
+          en: GeoGebra
+        url:
+          zh: https://www.geogebra.org/?lang=zh-CN
+          en: https://www.geogebra.org/
+        scope: both
+        note:
+          zh: 画出函数图像，拖动几何图形的顶点，观察哪些关系保持不变。
+          en: Plot a function or drag a vertex and see which geometric relationships hold.
+
+  - id: space
+    title:
+      zh: 太空可视化
+      en: Space visualizations
+    links:
+      - name:
+          zh: NASA Eyes
+          en: NASA Eyes
+        url:
+          zh: https://science.nasa.gov/eyes/
+          en: https://science.nasa.gov/eyes/
+        scope: global
+        note:
+          zh: 在三维视图里探索太阳系、追踪航天器，界面为英文。
+          en: Explore the solar system, exoplanets and Earth missions in interactive 3D, mainly in English.
