@@ -170,29 +170,3 @@ sites:
         description:
           zh: 每座岛的桥数要等于岛上的数字。让所有岛连通，桥不能交叉。
           en: Connect every island without crossings. Match each island’s total to its number.
-
-  - id: layton-quizknock
-    name:
-      zh: 雷顿教授 × QuizKnock
-      en: Professor Layton × QuizKnock
-    url:
-      zh: https://puzzle.layton.jp/zh-cn/
-      en: https://puzzle.layton.jp/us/
-    scope: both
-    language:
-      zh: 简体中文
-      en: English
-    description:
-      zh: 三道免费谜题，卡住时可以逐条看提示。刷新页面会清空进度。
-      en: Three free puzzles with hints you can reveal one at a time. Refreshing clears your progress.
-    games:
-      - id: layton_quizknock_challenge
-        title:
-          zh: 三道限定谜题
-          en: Three Event Puzzles
-        url:
-          zh: https://puzzle.layton.jp/zh-cn/
-          en: https://puzzle.layton.jp/us/
-        description:
-          zh: 看地图、逆转比赛结果、解火柴数字谜。刷新页面会清空进度。
-          en: Try a map, a tournament bracket or a matchstick puzzle. Refreshing clears your progress.

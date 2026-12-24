@@ -10,16 +10,21 @@
 - 需要上传文件的工具在卡片文案中说明云端处理或删除期限。没有证据时不写“安全”“私密”或“大陆可用”。
 - 外部站点随时可能调整功能、登录和可达性。页面内容只做低频精选，失效链接由外链检查发现后再复核，不同步第三方目录。
 
-## 2026-12-24 选品证据
+## 2026-12-25 在线工具复核
 
-### 工具
+把常见任务做到能保存或下载作为免费标准。仅能预览、限时试用、首次赠送额度或者需要会员才能去水印的流程，均不作为本次推荐依据。高级功能单独收费不影响基础用途的入选。大陆入口使用简中浏览器直连抽查，未登录或购买服务。只用临时生成的测试图案和单页 PDF，不上传用户文件。
 
-- [美图设计室](https://www.designkit.com/)在本次大陆出口的简中浏览器里展示抠图、消除和改尺寸等入口。海外访问可能显示 Designkit 的其他内容。可画与稿定在测试环境下分别显示验证页和拒绝访问，暂不选用。
-- [Photopea 官方介绍](https://www.photopea.com/learn/)和[隐私说明](https://www.photopea.com/privacy.html)说明编辑器在设备上运行，打开的文件不会离开设备，并支持栅格与矢量编辑。它作为全球候选，突出本地处理边界，不声称中国大陆网络可达。
-- [WPS PDF 在线拆分](https://pdf.wps.cn/split)是 WPS 官方简体中文入口，页面说明 PDF 通过云端服务器处理。它作为大陆简中候选，文案保留上传边界，不把“快速”写成测量结论。
-- [PDF24 中文工具页](https://tools.pdf24.org/zh/)列出合并、拆分、压缩、编辑、签名和转换等工具。[官方帮助中心](https://help.pdf24.org/zh/pdf24-tools-for-pdf-security/)说明在线文件经 SSL 传输，最迟在最后一次使用后一小时删除，部分工具可用 PDF24 Creator 离线处理。它作为全球候选，中文入口不代表大陆网络保证。
-- [ProcessOn 官方首页](https://www.processon.com/)说明支持思维导图、流程图和实时协作，并自动同步云端。它作为大陆简中候选，文案明确云端同步。
-- [Excalidraw 官方帮助](https://plus.excalidraw.com/how-to-start)说明无需账号即可使用，未协作时画面存于浏览器 LocalStorage，协作或分享时使用端到端加密。它作为全球候选，文案只描述官方边界。
+| 用途 | 大陆简中 | 全球 |
+| --- | --- | --- |
+| 在线修图 | [图图修图免费说明](https://tutuedit.com/tools/free)列明本地工具不限次，免注册且不加水印。云端 AI 另有每日额度，登录后的作品可同步到云端。[改尺寸](https://tutuedit.com/tools/resize)测试把 120 × 80 的样图缩至 6 × 4，下载的 PNG 尺寸相符。 | [Photopea](https://www.photopea.com/) 支持在本机编辑图层，[保存说明](https://www.photopea.com/learn/opening-saving)列明 PSD 和图片导出方式。免费版有广告。实测从网页编辑器导出 120 × 80 的 PNG。 |
+| PDF 处理 | [BentoPDF](https://www.bentopdf.com/zh/) 声明本地处理、无需注册、不限使用次数。实测在[合并页](https://www.bentopdf.com/zh/merge-pdf.html)选入两个单页文件，下载的合并结果为两页。 | [PDF24 FAQ](https://tools.pdf24.org/zh/faq)和[合并页](https://tools.pdf24.org/zh/merge-pdf)说明服务靠广告支持，免注册且不限次数。在线版需上传，本次核对到文件选择页，未把样本传给服务器。 |
+| 流程图与白板 | [draw.io](https://www.drawio.com/docs/about/) 的独立网页编辑器免费，可选设备存储。[导出说明](https://www.drawio.com/docs/manual/export/export-diagram/)包含 PNG 和 SVG。链接直接选择设备模式和页面语言。实测在简中编辑器中绘图并下载了 PNG。 | [Excalidraw 价格页](https://plus.excalidraw.com/pricing)列出免费编辑器、本地文件和 PNG、SVG 导出。云端工作区是另售的 Plus 服务，免费白板不依赖其试用。用临时图形实测导出，模拟系统保存对话框，核对了浏览器生成的 PNG 文件头。 |
+
+### 替换依据
+
+- [美图设计室大陆套餐](https://www.designkit.cn/pricing)的免费版只覆盖部分智能工具，标准会员列有智能抠图、AI 消除等。未能确认此前推荐的操作都能反复免费完成。
+- [WPS PDF 拆分页](https://pdf.wps.cn/split)同时出现无限次使用和会员专享合并拆分权益的说明，无法据此确认普通用户的免费范围。
+- [ProcessOn 个人免费版](https://www.processon.com/upgrade)限九个文件、标清导图，未包含无水印导出权益。
 
 ### 探索
 

@@ -22,6 +22,7 @@
   {% assign shelves = "tools,explore" | split: "," %}
   {% for shelf in shelves %}
     <h3 id="web-{{ shelf }}">{{ discovery[shelf] }}</h3>
+    {% if shelf == "tools" %}<p class="toy-picks__note">{{ discovery.tools_note }}</p>{% endif %}
     <div class="toy-picks__resources toy-picks__resources--{{ shelf }}">
       {% for use in site.data.toy_resources[shelf] %}
         <article id="pick-{{ use.id }}">

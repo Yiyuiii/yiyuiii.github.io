@@ -13,7 +13,7 @@ for (const route of ["/toys/", "/en/toys/"]) {
     await expect(next).toBeVisible();
 
     const sites = page.locator("#picks [data-game-site]");
-    await expect(sites).toHaveCount(3);
+    await expect(sites).toHaveCount(2);
     const guests = await page.locator("template#guest-games").evaluate(template =>
       Array.from(template.content.querySelectorAll("a"), link => link.href));
     const locals = await page.locator("#database details.toy-entry, #quick-challenges details.toy-entry, #logic-puzzles details.toy-entry")
@@ -21,6 +21,10 @@ for (const route of ["/toys/", "/en/toys/"]) {
     const all = new Set([...guests, ...locals]);
     expect(all.size).toBe(guests.length + 9);
     expect(all.size).toBeGreaterThanOrEqual(20);
+    const search = JSON.parse(await page.locator("#site-search-data").textContent());
+    const sitesInSearch = search.filter(item => item.url.includes("#pick-")).map(item => item.url);
+    const cards = await page.locator("#picks article").evaluateAll(nodes => nodes.map(node => node.id));
+    expect(sitesInSearch).toEqual(cards.map(id => route + "#" + id));
 
     const shelves = await page.locator("#picks a[href^='https:']").evaluateAll(nodes =>
       nodes.map(node => ({ href: node.href, target: node.target, rel: node.rel })));
@@ -31,6 +35,15 @@ for (const route of ["/toys/", "/en/toys/"]) {
     const hosts = new Set([...guests, ...shelves.map(link => link.href)].map(href => new URL(href).hostname));
     const gameHosts = await sites.evaluateAll(nodes => nodes.map(node => node.querySelector("a").hostname));
     expect(guests.every(url => gameHosts.includes(new URL(url).hostname))).toBe(true);
+
+    const tools = page.locator(".toy-picks__resources--tools");
+    await expect(page.locator("#web-tools + .toy-picks__note")).toContainText(route === "/toys/" ? "免费" : "free");
+    for (const id of ["edit-images", "pdf", "diagrams"]) {
+      const choices = tools.locator("#pick-" + id + " a");
+      await expect(choices).toHaveCount(2);
+      const links = await choices.evaluateAll(nodes => nodes.map(node => node.href));
+      expect(links.every(url => !all.has(url))).toBe(true);
+    }
 
     const first = await play.getAttribute("href");
     await next.click();
@@ -90,7 +103,7 @@ test("the external shelf and fallback game work without JavaScript", async ({ br
   try {
     const page = await context.newPage();
     await page.goto("/toys/");
-    await expect(page.locator("#picks [data-game-site]")).toHaveCount(3);
+    await expect(page.locator("#picks [data-game-site]")).toHaveCount(2);
     await expect(page.locator("#picks a[href]").first()).toBeVisible();
     await expect(page.locator("[data-game-next]")).toBeHidden();
     await expect(page.locator("[data-game-play]")).toHaveAttribute("href", /^https:/);

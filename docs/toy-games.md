@@ -6,7 +6,6 @@
 
 - `OrchidLines` 作为全球范围的英文算法与逻辑游戏目录，精选 `Culvert`、`Anthill`、`Fathom`、`Trawl`、`Watch`、`Mains`、`Rounds`、`Toll` 和 `Relay`。它们分别覆盖最小割、最短路径、带一次谎言的信息推理、集合覆盖、顶点覆盖、最小生成树、中国邮递员问题、布雷斯悖论和信号同步。
 - `Masu Puzzle` 提供简体中文和英文入口，每种谜题每日更新且无需注册。测试版精选星战、数回、点灯、数墙和数桥。站点说明玩法与历史题目等部分内容仍只有英文，因此卡片只描述游戏规则，不翻译原站正文。
-- `雷顿教授 × QuizKnock` 提供简体中文和英文官方活动页。测试版把三道限定题作为一个外部入口，保留原站的提示、语言选择和进度不保存说明。
 
 ## 评价与维护边界
 
@@ -16,6 +15,5 @@
 
 - OrchidLines 游戏目录 <https://orchidlines.com/tools/games/>，并核对了各精选游戏的官方说明页。
 - Masu Puzzle 简体中文目录 <https://masupuzzle.com/zh-hans/>、英文目录 <https://masupuzzle.com/>，以及五个谜题的中英文页面。
-- 雷顿教授 × QuizKnock 简体中文活动页 <https://puzzle.layton.jp/zh-cn/> 和英文活动页 <https://puzzle.layton.jp/us/>。
 
 核查重点是公开入口、语言路径、玩法边界和是否适合作为外部跳转。没有把页面抓取成功当作中国大陆可达性证明，也没有把原站的动态更新当成本站内容承诺。

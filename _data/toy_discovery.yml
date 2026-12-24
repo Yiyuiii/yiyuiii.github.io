@@ -11,6 +11,7 @@ zh:
   intro: 「大陆简中」优先考虑简体中文界面和大陆访问体验，「全球」侧重功能和上手难度。链接在新标签页打开。
   collections: 游戏与谜题
   tools: 在线工具
+  tools_note: 以下工具的常用功能和基础导出均可免费使用，不依赖限时试用。
   explore: 交互探索
   scope:
     cn: 大陆简中
@@ -30,6 +31,7 @@ en:
   intro: Mainland picks favor Simplified Chinese and access from mainland China. Global picks focus on features and ease of use. Links open in new tabs.
   collections: Games and puzzles
   tools: Online tools
+  tools_note: Everyday tasks and basic exports are free without starting a trial.
   explore: Interactive learning
   scope:
     cn: Mainland China

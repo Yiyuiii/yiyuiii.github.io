@@ -34,7 +34,7 @@ def test_bilingual_shelves_and_nonduplicated_game_pool():
     ids = set()
     guests = {lang: set() for lang in LANGUAGES}
     sites = load("games")["sites"]
-    assert len(sites) == 3
+    assert [site["id"] for site in sites] == ["orchidlines", "masu-puzzle"]
     for site in sites:
         assert site["id"] not in ids
         ids.add(site["id"])
